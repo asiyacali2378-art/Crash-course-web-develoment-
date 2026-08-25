@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Registration Form</title>
+</head>
+<body>
+
+    <h1>University Registration Form</h1>
+
+    <p>Please complete the form to register for your university course.</p>
+
+    <form action="#" method="post">
+
+        <div>
+            <label for="fullname">Full Name:</label>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                required
+                minlength="3"
+                maxlength="50"
+                placeholder="Enter your full name"
+            >
+        </div>
+
+        <br>
+
+        <div>
+            <label for="email">Email Address:</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="example@email.com"
+            >
+        </div>
+
+        <br>
+
+        <div>
+            <label for="studentid">Student ID:</label>
+            <input
+                type="text"
+                id="studentid"
+                name="studentid"
+                required
+                pattern="[0-9]{6}"
+                placeholder="Enter 6-digit student ID"
+                title="Student ID must contain exactly 6 digits"
+            >
+        </div>
+
+        <br>
+
+        <div>
+            <label for="course">Course Name:</label>
+            <input
+                type="text"
+                id="course"
+                name="course"
+                required
+                minlength="3"
+                placeholder="Enter your course"
+            >
+        </div>
+
+        <br>
+
+        <fieldset>
+            <legend>Select your study level:</legend>
+
+            <input
+                type="radio"
+                id="undergraduate"
+                name="level"
+                value="Undergraduate"
+                required
+            >
+            <label for="undergraduate">Undergraduate</label>
+
+            <input
+                type="radio"
+                id="postgraduate"
+                name="level"
+                value="Postgraduate"
+            >
+            <label for="postgraduate">Postgraduate</label>
+        </fieldset>
+
+        <br>
+
+        <div>
+            <label for="message">Why did you choose this course?</label>
+            <br>
+
+            <textarea
+                id="message"
+                name="message"
+                rows="5"
+                cols="40"
+                required
+                minlength="20"
+                maxlength="300"
+                placeholder="Write at least 20 characters..."
+            ></textarea>
+        </div>
+
+        <br>
+
+        <div>
+            <input
+                type="checkbox"
+                id="terms"
+                name="terms"
+                required
+            >
+            <label for="terms">
+                I confirm that the information provided is correct.
+            </label>
+        </div>
+
+        <br>
+
+        <button type="submit">Register Now</button>
+
+    </form>
+
+</body>
+</html>
